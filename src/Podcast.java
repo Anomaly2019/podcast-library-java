@@ -1,14 +1,19 @@
 public class Podcast {
     private String title;
     private String host;
-    private int episodes;
+    private String genre;
+    private int durationMinutes;
+    private int year;
 
-    public Podcast(String title, String host, int episodes) {
+    public Podcast(String title, String host, String genre, int durationMinutes, int year) {
         this.title = title;
         this.host = host;
-        this.episodes = episodes;
+        this.genre = genre;
+        this.durationMinutes = durationMinutes;
+        this.year = year;
     }
 
+    // Getters only to keep it simple
     public String getTitle() {
         return title;
     }
@@ -17,16 +22,21 @@ public class Podcast {
         return host;
     }
 
-    public int getEpisodes() {
-        return episodes;
+    public String getGenre() {
+        return genre;
+    }
+
+    public int getDurationMinutes() {
+        return durationMinutes;
+    }
+
+    public int getYear() {
+        return year;
     }
 
     @Override
     public String toString() {
-        return "Podcast{" +
-                "title='" + title + '\'' +
-                ", host='" + host + '\'' +
-                ", episodes=" + episodes +
-                '}';
+        // Simple formatted line for console output
+        return title + " | " + host + " | " + genre + " | " + durationMinutes + " min | " + year;
     }
 }

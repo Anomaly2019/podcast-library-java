@@ -1,25 +1,32 @@
-# Podcast Library
+# Podcast Library (Java Console)
 
-A simple Java console application to manage a podcast library.
+## Purpose
 
-## Description
+A small Java console application to manage a local library of podcasts.  
+It loads podcast data from a text file and lets you list, search, and sort podcasts using a simple menu.
 
-This program allows users to:
+## Features
 
-- List all podcasts
-- Search podcasts by title
+- Load podcasts from a text file (one podcast per line)
+- Show all podcasts in a formatted list
+- Search podcasts by year
+- Search podcasts by genre
+- Search podcasts by host (optional)
+- Count how many podcasts exist in a specific genre (optional)
+- Sort podcasts by year (optional)
 
-## Technologies
+## Project Structure
 
-- Java 17
-- OOP (Classes: Podcast, Library, Main)
+- `Podcast.java` – simple data class that stores title, host, genre, duration, and year
+- `PodcastLibrary.java` – manages the list of podcasts and provides search/sort methods
+- `Main.java` – console menu, file loading, and user interaction
+- `podcasts.txt` – example input file with podcast data (title;host;genre;duration;year)
 
-## How to Run
+## Requirements
 
-1. Navigate to the `src` folder
-2. Compile: `javac *.java`
-3. Run: `java Main`
+- Java 8 or later
+- A terminal/command prompt
 
-## Role
+## How to Compile
 
-Backend developer: implemented classes, search logic, and CLI menu.
+From the project directory:
